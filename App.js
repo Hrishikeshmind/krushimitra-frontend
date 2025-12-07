@@ -183,7 +183,25 @@ const translations = {
     help: 'Help Center',
     forecast: 'Forecast for',
     aiInsight: 'AI Insight',
+    aiInsight: 'AI Insight',
     aiInsightText: 'AI expects an upward trend for {crop} this week due to high demand.',
+    myCrops: 'My Crops',
+    addNewCrop: 'Add New Crop',
+    cropName: 'Crop Name',
+    harvestDate: 'Expected Harvest Date',
+    expectedQty: 'Expected Quantity (Qtl)',
+    saveCrop: 'Save Crop',
+    cancel: 'Cancel',
+    cropTargets: 'Crop Targets',
+    proposedContracts: 'Proposed Contracts',
+    myFPO: 'My FPO',
+    joinFPO: 'Join FPO',
+    joinAnFPO: 'Join an FPO',
+    searchFPOPlaceholder: 'Search by Village or Crop...',
+    viewDetailsJoin: 'View Details & Join',
+    viewDetailsJoin: 'View Details & Join',
+    learnGrow: 'Learn & Grow',
+    humidity: 'Humidity',
   },
   mr: { // Marathi
     welcome: 'परत स्वागत आहे,',
@@ -205,6 +223,22 @@ const translations = {
     forecast: 'अंदाज: ',
     aiInsight: 'AI विश्लेषण',
     aiInsightText: '{crop} साठी या आठवड्यात जास्त मागणीमुळे भाव वाढण्याची शक्यता आहे.',
+    myCrops: 'माझी पिके',
+    addNewCrop: 'नवीन पीक जोडा',
+    cropName: 'पिकाचे नाव',
+    harvestDate: 'अपेक्षित कापणी तारीख',
+    expectedQty: 'अपेक्षित प्रमाण (क्विंटल)',
+    saveCrop: 'पीक जतन करा',
+    cancel: 'रद्द करा',
+    cropTargets: 'पीक उद्दिष्टे',
+    proposedContracts: 'प्रस्तावित करार',
+    myFPO: 'माझा एफपीओ',
+    joinFPO: 'एफपीओ मध्ये सामील व्हा',
+    joinAnFPO: 'एखाद्या एफपीओ मध्ये सामील व्हा',
+    searchFPOPlaceholder: 'गाव किंवा पिकाने शोधा...',
+    viewDetailsJoin: 'तपशील पहा आणि सामील व्हा',
+    learnGrow: 'शिका आणि प्रगती करा',
+    humidity: 'सापेक्ष आर्द्रता',
   },
   hi: { // Hindi
     welcome: 'वापसी पर स्वागत है,',
@@ -226,6 +260,22 @@ const translations = {
     forecast: 'पूर्वानुमान: ',
     aiInsight: 'AI अंतर्दृष्टि',
     aiInsightText: 'उच्च मांग के कारण इस सप्ताह {crop} के लिए ऊपर की ओर रुझान की उम्मीद है।',
+    myCrops: 'मेरी फसलें',
+    addNewCrop: 'नई फसल जोड़ें',
+    cropName: 'फसल का नाम',
+    harvestDate: 'अपेक्षित कटाई की तारीख',
+    expectedQty: 'अपेक्षित मात्रा (क्विंटल)',
+    saveCrop: 'फसल सहेजें',
+    cancel: 'रद्द करें',
+    cropTargets: 'फसल लक्ष्य',
+    proposedContracts: 'प्रस्तावित अनुबंध',
+    myFPO: 'मेरा FPO',
+    joinFPO: 'FPO में शामिल हों',
+    joinAnFPO: 'एक FPO में शामिल हों',
+    searchFPOPlaceholder: 'गाँव या फसल द्वारा खोजें...',
+    viewDetailsJoin: 'विवरण देखें और शामिल हों',
+    learnGrow: 'सीखें और बढ़ें',
+    humidity: 'नमी',
   },
   te: { // Telugu
     welcome: 'స్వాగతం,',
@@ -247,6 +297,22 @@ const translations = {
     forecast: 'అంచనా: ',
     aiInsight: 'AI ఊహ',
     aiInsightText: 'అధిక డిమాండ్ కారణంగా ఈ వారం {crop} ధర పెరిగే అవకాశం ఉంది.',
+    myCrops: 'నా పంటలు',
+    addNewCrop: 'కొత్త పంటను జోడించండి',
+    cropName: 'పంట పేరు',
+    harvestDate: 'ఆశించిన కోత తేదీ',
+    expectedQty: 'ఆశించిన పరిమాణం (Qtl)',
+    saveCrop: 'పంటను సేవ్ చేయండి',
+    cancel: 'రద్దు చేయండి',
+    cropTargets: 'పంట లక్ష్యాలు',
+    proposedContracts: 'ప్రతిపాదిత ఒప్పందాలు',
+    myFPO: 'నా FPO',
+    joinFPO: 'FPO లో చేరండి',
+    joinAnFPO: 'ఒక FPO లో చేరండి',
+    searchFPOPlaceholder: 'గ్రామం లేదా పంట ద్వారా శోధించండి...',
+    viewDetailsJoin: 'వివరాలను వీక్షించండి & చేరండి',
+    learnGrow: 'నేర్చుకోండి & ఎదగండి',
+    humidity: 'తేమ',
   },
   ta: { // Tamil
     welcome: 'நல்வரவு,',
@@ -268,6 +334,22 @@ const translations = {
     forecast: 'முன்னறிவிப்பு: ',
     aiInsight: 'AI நுண்ணறிவு',
     aiInsightText: 'அதிக தேவை காரணமாக இந்த வாரம் {crop} விலை உயரும் என எதிர்பார்க்கப்படுகிறது.',
+    myCrops: 'எனது பயிர்கள்',
+    addNewCrop: 'புதிய பயிரைச் சேர்',
+    cropName: 'பயிர் பெயர்',
+    harvestDate: 'எதிர்பார்க்கப்படும் அறுவடை தேதி',
+    expectedQty: 'எதிர்பார்க்கப்படும் அளவு (Qtl)',
+    saveCrop: 'பயிரைச் சேமி',
+    cancel: 'ரத்துசெய்',
+    cropTargets: 'பயிர் இலக்குகள்',
+    proposedContracts: 'முன்மொழியப்பட்ட ஒப்பந்தங்கள்',
+    myFPO: 'எனது FPO',
+    joinFPO: 'FPO இல் சேரவும்',
+    joinAnFPO: 'ஒரு FPO இல் சேரவும்',
+    searchFPOPlaceholder: 'கிராமம் அல்லது பயிர் மூலம் தேடவும்...',
+    viewDetailsJoin: 'விவரங்களைப் பார்த்து சேரவும்',
+    learnGrow: 'கற்று & வளர',
+    humidity: 'ஈரப்பதம்',
   },
   kn: { // Kannada
     welcome: 'ಸ್ವಾಗತ,',
@@ -278,7 +360,7 @@ const translations = {
     trade: 'ವ್ಯಾಪಾರ',
     fpo: 'FPO',
     learn: 'ಕಲಿಯಿರಿ',
-    profile: 'ಪ್ರೊಫೈಲ್',
+    profile: 'ಪ್ರೊಫైಲ್',
     selectLanguage: 'ಭಾಷೆಯನ್ನು ಆಯ್ಕೆಮಾಡಿ',
     logout: 'ಲಾಗ್ ಔಟ್',
     editProfile: 'ಪ್ರೊಫೈಲ್ ಎಡಿಟ್ ಮಾಡಿ',
@@ -289,6 +371,22 @@ const translations = {
     forecast: 'ಮುನ್ಸೂಚನೆ: ',
     aiInsight: 'AI ಒಳನೋಟ',
     aiInsightText: 'ಹೆಚ್ಚಿನ ಬೇಡಿಕೆಯಿಂದಾಗಿ ಈ ವಾರ {crop} ಬೆಲೆ ಏರಿಕೆಯಾಗುವ ನಿರೀಕ್ಷೆಯಿದೆ.',
+    myCrops: 'ನನ್ನ ಬೆಳೆಗಳು',
+    addNewCrop: 'ಹೊಸ ಬೆಳೆಯನ್ನು ಸೇರಿಸಿ',
+    cropName: 'ಬೆಳೆಯ ಹೆಸರು',
+    harvestDate: 'ನಿರೀಕ್ಷಿತ ಕೊಯ್ಲು ದಿನಾಂಕ',
+    expectedQty: 'ನಿರೀಕ್ಷಿತ ಪ್ರಮಾಣ (Qtl)',
+    saveCrop: 'ಬೆಳೆಯನ್ನು ಉಳಿಸಿ',
+    cancel: 'ರದ್ದುಮಾಡಿ',
+    cropTargets: 'ಬೆಳೆ ಗುರಿಗಳು',
+    proposedContracts: 'ಪ್ರಸ್ತಾಪಿತ ಒಪ್ಪಂದಗಳು',
+    myFPO: 'ನನ್ನ FPO',
+    joinFPO: 'FPO ಗೆ ಸೇರಿ',
+    joinAnFPO: 'ಒಂದು FPO ಗೆ ಸೇರಿ',
+    searchFPOPlaceholder: 'ಗ್ರಾಮ ಅಥವಾ ಬೆಳೆಯ ಮೂಲಕ ಹುಡುಕಿ...',
+    viewDetailsJoin: 'ವಿವರಗಳನ್ನು ವೀಕ್ಷಿಸಿ & ಸೇರಿ',
+    learnGrow: 'ಕಲಿಯಿರಿ & ಬೆಳೆಯಿರಿ',
+    humidity: 'ತೇವಾಂಶ',
   }
 };
 
@@ -367,7 +465,7 @@ const HomeScreen = () => {
       {/* Welcome Section */}
       <View style={styles.homeHeader}>
         <View>
-          <Text style={styles.greetingSub}>Welcome back,</Text>
+          <Text style={styles.greetingSub}>{t('welcome')}</Text>
           <Text style={styles.greetingMain}>Ramesh Kumar</Text>
         </View>
         <View style={styles.headerLeafContainer}>
@@ -394,13 +492,13 @@ const HomeScreen = () => {
           </View>
           <View style={styles.weatherFooter}>
             <Text style={styles.weatherCondition}>{weatherData.condition}</Text>
-            <Text style={styles.weatherDetail}>Humidity: {weatherData.humidity}</Text>
+            <Text style={styles.weatherDetail}>{t('humidity')}: {weatherData.humidity}</Text>
           </View>
         </LinearGradient>
       </View>
 
       {/* Market Highlights */}
-      <Text style={styles.sectionTitle}>Market Highlights Today</Text>
+      <Text style={styles.sectionTitle}>{t('marketHighlights')}</Text>
       <ScrollView horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={styles.highlightsScroll}>
         {[
           { id: 1, crop: 'Soybean', price: '₹5,400', trend: 'up' },
@@ -425,9 +523,7 @@ const HomeScreen = () => {
       </ScrollView>
 
       {/* Price Prediction Section */}
-      <Text style={styles.sectionTitle}>AI Price Prediction (10 Days)</Text>
-
-      {/* Crop Selector */}
+      <Text style={styles.sectionTitle}>{t('pricePrediction')}</Text>
       <ScrollView horizontal showsHorizontalScrollIndicator={false} style={styles.cropSelectorScroll}>
         {crops.map((crop) => (
           <TouchableOpacity
@@ -443,7 +539,7 @@ const HomeScreen = () => {
       {/* Prediction Chart/List */}
       <View style={styles.predictionContainer}>
         <View style={styles.predictionHeader}>
-          <Text style={styles.predictionTitle}>Forecast for {predictionCrop}</Text>
+          <Text style={styles.predictionTitle}>{t('forecast')} {predictionCrop}</Text>
           <MaterialCommunityIcons name="chart-line" size={20} color="#059669" />
         </View>
 
@@ -466,7 +562,7 @@ const HomeScreen = () => {
         <View style={styles.aiInsightBox}>
           <MaterialCommunityIcons name="robot" size={18} color="#059669" style={{ marginRight: 8 }} />
           <Text style={styles.aiInsightText}>
-            AI expects an upward trend for {predictionCrop} this week due to high demand.
+            {t('aiInsightText', { crop: predictionCrop })}
           </Text>
         </View>
       </View>
@@ -476,56 +572,133 @@ const HomeScreen = () => {
   );
 };
 
-const MarketScreen = () => (
-  <ScrollView contentContainerStyle={styles.screenScroll} showsVerticalScrollIndicator={false}>
-    <Text style={styles.headerTitle}>Market Prices</Text>
+const MyCropScreen = ({ onBack }) => {
+  const { t } = useLanguage();
+  const [showCreateForm, setShowCreateForm] = useState(false);
+  const [myCrops, setMyCrops] = useState([
+    { id: 1, name: 'Soybean', harvestDate: '2024-12-15', quantity: '50 Qtl', status: 'Growing' },
+    { id: 2, name: 'Cotton', harvestDate: '2025-01-20', quantity: '120 Qtl', status: 'Ready' },
+  ]);
 
-    {/* Search & Filter */}
-    <View style={styles.searchContainer}>
-      <Feather name="search" size={20} color="#9CA3AF" />
-      <TextInput placeholder="Search commodity..." style={styles.searchInput} placeholderTextColor="#9CA3AF" />
-    </View>
+  // Form State
+  const [cropName, setCropName] = useState('');
+  const [harvestDate, setHarvestDate] = useState(''); // Simple text for demo
+  const [quantity, setQuantity] = useState('');
 
-    <ScrollView horizontal showsHorizontalScrollIndicator={false} style={styles.filterScroll}>
-      {['All', 'Grains', 'Vegetables', 'Pulses', 'Spices'].map((filter, index) => (
-        <TouchableOpacity key={index} style={[styles.filterChip, index === 0 && styles.filterChipActive]}>
-          <Text style={[styles.filterText, index === 0 && styles.filterTextActive]}>{filter}</Text>
+  const handleAddCrop = () => {
+    if (!cropName || !quantity) {
+      Alert.alert('Error', 'Please fill in all details');
+      return;
+    }
+    const newCrop = {
+      id: Date.now(),
+      name: cropName,
+      harvestDate: harvestDate || 'TBD',
+      quantity: quantity,
+      status: 'Planned',
+    };
+    setMyCrops([...myCrops, newCrop]);
+    setShowCreateForm(false);
+    setCropName('');
+    setHarvestDate('');
+    setQuantity('');
+    Alert.alert('Success', 'Crop added successfully!');
+  };
+
+  return (
+    <ScrollView contentContainerStyle={styles.screenScroll} showsVerticalScrollIndicator={false}>
+      <View style={{ flexDirection: 'row', alignItems: 'center', marginBottom: 24 }}>
+        <TouchableOpacity onPress={onBack} style={{ marginRight: 12 }}>
+          <Feather name="arrow-left" size={24} color="#111827" />
         </TouchableOpacity>
-      ))}
-    </ScrollView>
+        <Text style={[styles.headerTitle, { marginBottom: 0 }]}>{t('myCrops')}</Text>
+      </View>
 
-    {/* Commodity List */}
-    <View style={styles.commodityList}>
-      {[
-        { id: 1, name: 'Wheat (Lokwan)', price: '₹2,350', unit: 'Qtl', change: '+15', up: true },
-        { id: 2, name: 'Soybean (Yellow)', price: '₹5,420', unit: 'Qtl', change: '+40', up: true },
-        { id: 3, name: 'Tur (Red)', price: '₹9,100', unit: 'Qtl', change: '-25', up: false },
-        { id: 4, name: 'Onion (Red)', price: '₹1,200', unit: 'Qtl', change: '+100', up: true },
-        { id: 5, name: 'Maize', price: '₹1,950', unit: 'Qtl', change: '-10', up: false },
-      ].map((item) => (
-        <View key={item.id} style={styles.commodityCard}>
-          <View style={styles.commodityInfo}>
-            <View style={styles.commodityIcon}>
-              <Text style={styles.commodityIconText}>{item.name[0]}</Text>
-            </View>
-            <View>
-              <Text style={styles.commodityName}>{item.name}</Text>
-              <Text style={styles.commodityUnit}>Per {item.unit}</Text>
-            </View>
+      {/* Toggle / Action Button */}
+      {!showCreateForm ? (
+        <TouchableOpacity style={styles.createCropBtn} onPress={() => setShowCreateForm(true)}>
+          <MaterialCommunityIcons name="plus" size={24} color="#FFFFFF" />
+          <Text style={styles.createCropBtnText}>{t('addNewCrop')}</Text>
+        </TouchableOpacity>
+      ) : (
+        <TouchableOpacity style={styles.cancelBtn} onPress={() => setShowCreateForm(false)}>
+          <Feather name="x" size={20} color="#EF4444" />
+          <Text style={styles.cancelBtnText}>{t('cancel')}</Text>
+        </TouchableOpacity>
+      )}
+
+      {showCreateForm ? (
+        <View style={styles.createCropForm}>
+          <Text style={styles.formTitle}>{t('addNewCrop')}</Text>
+
+          <Text style={styles.label}>{t('cropName')}</Text>
+          <View style={styles.inputWrapper}>
+            <TextInput
+              style={styles.input}
+              placeholder="e.g. Wheat, Gram"
+              placeholderTextColor="#9CA3AF"
+              value={cropName}
+              onChangeText={setCropName}
+            />
           </View>
-          <View style={styles.commodityPriceContainer}>
-            <Text style={styles.commodityPrice}>{item.price}</Text>
-            <View style={[styles.trendBadge, { backgroundColor: item.up ? '#DCFCE7' : '#FEE2E2' }]}>
-              <Feather name={item.up ? 'trending-up' : 'trending-down'} size={12} color={item.up ? '#16A34A' : '#DC2626'} />
-              <Text style={[styles.trendText, { color: item.up ? '#16A34A' : '#DC2626' }]}>{item.change}</Text>
-            </View>
+
+          <Text style={styles.label}>{t('harvestDate')}</Text>
+          <View style={styles.inputWrapper}>
+            <TextInput
+              style={styles.input}
+              placeholder="e.g. 25 Dec 2024"
+              placeholderTextColor="#9CA3AF"
+              value={harvestDate}
+              onChangeText={setHarvestDate}
+            />
+            <Feather name="calendar" size={18} color="#9CA3AF" style={{ marginRight: 12 }} />
           </View>
+
+          <Text style={styles.label}>{t('expectedQty')}</Text>
+          <View style={styles.inputWrapper}>
+            <TextInput
+              style={styles.input}
+              placeholder="e.g. 100"
+              placeholderTextColor="#9CA3AF"
+              keyboardType="numeric"
+              value={quantity}
+              onChangeText={setQuantity}
+            />
+          </View>
+
+          <TouchableOpacity style={styles.saveCropBtn} onPress={handleAddCrop}>
+            <Text style={styles.saveCropBtnText}>{t('saveCrop')}</Text>
+          </TouchableOpacity>
         </View>
-      ))}
-    </View>
-    <View style={{ height: 100 }} />
-  </ScrollView>
-);
+      ) : (
+        <View style={styles.myCropsList}>
+          {myCrops.map((crop) => (
+            <View key={crop.id} style={styles.myCropCard}>
+              <View style={styles.myCropHeader}>
+                <View style={styles.myCropIcon}>
+                  <MaterialCommunityIcons name="sprout" size={24} color="#059669" />
+                </View>
+                <View style={{ flex: 1 }}>
+                  <Text style={styles.myCropName}>{crop.name}</Text>
+                  <Text style={styles.myCropDate}>Harvest: {crop.harvestDate}</Text>
+                </View>
+                <View style={styles.myCropBadge}>
+                  <Text style={styles.myCropBadgeText}>{crop.status}</Text>
+                </View>
+              </View>
+              <View style={styles.myCropFooter}>
+                <Text style={styles.myCropQtyLabel}>Expected Yield:</Text>
+                <Text style={styles.myCropQtyValue}>{crop.quantity}</Text>
+              </View>
+            </View>
+          ))}
+        </View>
+      )}
+
+      <View style={{ height: 100 }} />
+    </ScrollView>
+  );
+};
 
 const TradeScreen = () => (
   <ScrollView contentContainerStyle={styles.screenScroll} showsVerticalScrollIndicator={false}>
@@ -588,42 +761,50 @@ const TradeScreen = () => (
   </ScrollView>
 );
 
-const LearnScreen = () => (
-  <ScrollView contentContainerStyle={styles.screenScroll} showsVerticalScrollIndicator={false}>
-    <Text style={styles.headerTitle}>Learn & Grow</Text>
+const LearnScreen = ({ onBack }) => {
+  const { t } = useLanguage();
+  return (
+    <ScrollView contentContainerStyle={styles.screenScroll} showsVerticalScrollIndicator={false}>
+      <View style={{ flexDirection: 'row', alignItems: 'center', marginBottom: 24 }}>
+        <TouchableOpacity onPress={onBack} style={{ marginRight: 12 }}>
+          <Feather name="arrow-left" size={24} color="#111827" />
+        </TouchableOpacity>
+        <Text style={[styles.headerTitle, { marginBottom: 0 }]}>{t('learnGrow')}</Text>
+      </View>
 
-    <ScrollView horizontal showsHorizontalScrollIndicator={false} style={styles.courseFilterScroll}>
-      {['All', 'Video', 'Articles', 'Schemes'].map((t, i) => (
-        <View key={i} style={[styles.courseFilter, i === 0 && styles.courseFilterActive]}>
-          <Text style={[styles.courseFilterText, i === 0 && styles.courseFilterTextActive]}>{t}</Text>
-        </View>
-      ))}
-    </ScrollView>
-
-    <View style={styles.coursesGrid}>
-      {[
-        { id: 1, title: 'Modern Irrigation', type: 'Video', dur: '12 min', color: '#E0F2FE' },
-        { id: 2, title: 'Soil Testing Guide', type: 'Article', dur: '5 min Read', color: '#DCFCE7' },
-        { id: 3, title: 'Govt Subsidies 2024', type: 'Scheme', dur: 'Info', color: '#FEF3C7' },
-        { id: 4, title: 'Organic Pesticides', type: 'Video', dur: '8 min', color: '#FAE8FF' },
-      ].map((item) => (
-        <View key={item.id} style={styles.courseCard}>
-          <View style={[styles.courseThumbnail, { backgroundColor: item.color }]}>
-            <MaterialCommunityIcons name="play-circle-outline" size={40} color="#374151" opacity={0.5} />
+      <ScrollView horizontal showsHorizontalScrollIndicator={false} style={styles.courseFilterScroll}>
+        {['All', 'Video', 'Articles', 'Schemes'].map((t, i) => (
+          <View key={i} style={[styles.courseFilter, i === 0 && styles.courseFilterActive]}>
+            <Text style={[styles.courseFilterText, i === 0 && styles.courseFilterTextActive]}>{t}</Text>
           </View>
-          <View style={styles.courseInfo}>
-            <View style={styles.courseTag}>
-              <Text style={styles.courseTagText}>{item.type}</Text>
+        ))}
+      </ScrollView>
+
+      <View style={styles.coursesGrid}>
+        {[
+          { id: 1, title: 'Modern Irrigation', type: 'Video', dur: '12 min', color: '#E0F2FE' },
+          { id: 2, title: 'Soil Testing Guide', type: 'Article', dur: '5 min Read', color: '#DCFCE7' },
+          { id: 3, title: 'Govt Subsidies 2024', type: 'Scheme', dur: 'Info', color: '#FEF3C7' },
+          { id: 4, title: 'Organic Pesticides', type: 'Video', dur: '8 min', color: '#FAE8FF' },
+        ].map((item) => (
+          <View key={item.id} style={styles.courseCard}>
+            <View style={[styles.courseThumbnail, { backgroundColor: item.color }]}>
+              <MaterialCommunityIcons name="play-circle-outline" size={40} color="#374151" opacity={0.5} />
             </View>
-            <Text style={styles.courseTitle}>{item.title}</Text>
-            <Text style={styles.courseDur}>{item.dur}</Text>
+            <View style={styles.courseInfo}>
+              <View style={styles.courseTag}>
+                <Text style={styles.courseTagText}>{item.type}</Text>
+              </View>
+              <Text style={styles.courseTitle}>{item.title}</Text>
+              <Text style={styles.courseDur}>{item.dur}</Text>
+            </View>
           </View>
-        </View>
-      ))}
-    </View>
-    <View style={{ height: 100 }} />
-  </ScrollView>
-);
+        ))}
+      </View>
+      <View style={{ height: 100 }} />
+    </ScrollView>
+  );
+};
 
 const ProfileScreen = ({ onLogout }) => {
   const { language, setLanguage, t } = useLanguage();
@@ -736,81 +917,216 @@ const FPOHomeScreen = () => (
       </View>
     </View>
 
-    {/* Recent Activities */}
-    <Text style={styles.sectionTitle}>Recent Activities</Text>
-    {['New Member Added: Ramesh Kumar', 'Contract #402 Approved', 'Market Price Alert Sent'].map((act, i) => (
-      <View key={i} style={styles.activityCard}>
-        <View style={styles.activityDot} />
-        <Text style={styles.activityText}>{act}</Text>
-      </View>
-    ))}
-  </ScrollView>
-);
-
-const MembersScreen = () => (
-  <ScrollView contentContainerStyle={styles.screenScroll} showsVerticalScrollIndicator={false}>
-    <View style={styles.header}>
-      <Text style={styles.headerTitle}>Members Directory</Text>
-    </View>
+    {/* Members Section (Merged) */}
+    <Text style={styles.sectionTitle}>Members Directory</Text>
     <View style={styles.searchContainer}>
       <Feather name="search" size={20} color="#9CA3AF" />
       <TextInput placeholder="Search members..." style={styles.searchInput} placeholderTextColor="#9CA3AF" />
     </View>
-    {[1, 2, 3, 4, 5].map((i) => (
-      <View key={i} style={styles.memberCard}>
+    {[
+      { id: 1, name: 'Suresh Patil', location: 'Akola, MH' },
+      { id: 2, name: 'Ramesh Kumar', location: 'Amravati, MH' },
+      { id: 3, name: 'Anita Deshmukh', location: 'Pune, MH' },
+      { id: 4, name: 'Vijay Singh', location: 'Nagpur, MH' },
+    ].map((m) => (
+      <View key={m.id} style={styles.memberCard}>
         <View style={styles.memberAvatar}>
-          <Text style={styles.memberInitials}>M{i}</Text>
+          <Text style={styles.memberInitials}>{m.name.charAt(0)}</Text>
         </View>
         <View style={styles.memberInfo}>
-          <Text style={styles.memberName}>Member Name {i}</Text>
-          <Text style={styles.memberLocation}>Village, District</Text>
+          <Text style={styles.memberName}>{m.name}</Text>
+          <Text style={styles.memberLocation}>{m.location}</Text>
         </View>
         <TouchableOpacity style={styles.callBtn}>
           <Feather name="phone" size={18} color="#059669" />
         </TouchableOpacity>
       </View>
     ))}
+    <View style={{ height: 100 }} />
   </ScrollView>
 );
 
-const FPOContractsScreen = () => (
-  <TradeScreen /> // Reusing Trade Screen for now as it's similar (listing contracts)
-);
+const FPOCropsScreen = ({ onBack }) => {
+  const [fpoCrops, setFpoCrops] = useState([
+    { id: 1, type: 'Soybean', quantity: '500 Qtl', target: '1000 Qtl' },
+    { id: 2, type: 'Cotton', quantity: '200 Qtl', target: '500 Qtl' },
+  ]);
+  const [showAddForm, setShowAddForm] = useState(false);
+  const [newType, setNewType] = useState('');
+  const [newQty, setNewQty] = useState('');
+  const [newTarget, setNewTarget] = useState('');
 
-const AnalyticsScreen = () => (
-  <ScrollView contentContainerStyle={styles.screenScroll} showsVerticalScrollIndicator={false}>
-    <View style={styles.header}>
-      <Text style={styles.headerTitle}>Analytics & AI</Text>
-    </View>
+  const handleAddTarget = () => {
+    if (!newType || !newQty || !newTarget) return;
+    const newCrop = { id: Date.now(), type: newType, quantity: newQty, target: newTarget };
+    setFpoCrops([...fpoCrops, newCrop]);
+    setShowAddForm(false);
+    setNewType(''); setNewQty(''); setNewTarget('');
+  };
 
-    <View style={styles.chartCard}>
-      <Text style={styles.chartTitle}>Crop Yield Prediction (AI)</Text>
-      <View style={{ height: 150, alignItems: 'center', justifyContent: 'center', backgroundColor: '#F9FAFB', borderRadius: 12, marginTop: 12 }}>
-        <Text style={{ color: '#9CA3AF' }}>AI Prediction Chart Placeholder</Text>
-        <Feather name="bar-chart" size={40} color="#D1D5DB" style={{ marginTop: 8 }} />
+  return (
+    <ScrollView contentContainerStyle={styles.screenScroll} showsVerticalScrollIndicator={false}>
+      <View style={{ flexDirection: 'row', alignItems: 'center', marginBottom: 24 }}>
+        <TouchableOpacity onPress={onBack} style={{ marginRight: 12 }}>
+          <Feather name="arrow-left" size={24} color="#111827" />
+        </TouchableOpacity>
+        <Text style={[styles.headerTitle, { marginBottom: 0 }]}>FPO Crop Targets</Text>
       </View>
-      <Text style={styles.aiInsight}>AI Insight: Yield expected to increase by 15% this season due to favorable weather.</Text>
-    </View>
 
-    <View style={styles.chartCard}>
-      <Text style={styles.chartTitle}>Revenue Growth</Text>
-      <View style={{ height: 150, alignItems: 'center', justifyContent: 'center', backgroundColor: '#F9FAFB', borderRadius: 12, marginTop: 12 }}>
-        <Text style={{ color: '#9CA3AF' }}>Revenue Chart Placeholder</Text>
-        <Feather name="trending-up" size={40} color="#D1D5DB" style={{ marginTop: 8 }} />
+      {!showAddForm ? (
+        <TouchableOpacity style={styles.createCropBtn} onPress={() => setShowAddForm(true)}>
+          <MaterialCommunityIcons name="plus" size={24} color="#FFFFFF" />
+          <Text style={styles.createCropBtnText}>Add New Target</Text>
+        </TouchableOpacity>
+      ) : (
+        <View style={styles.createCropForm}>
+          <Text style={styles.formTitle}>Set New Target</Text>
+          <Text style={styles.label}>Crop Type</Text>
+          <View style={styles.inputWrapper}>
+            <TextInput style={styles.input} placeholder="e.g. Wheat" placeholderTextColor="#9CA3AF" value={newType} onChangeText={setNewType} />
+          </View>
+          <Text style={styles.label}>Current Quantity</Text>
+          <View style={styles.inputWrapper}>
+            <TextInput style={styles.input} placeholder="e.g. 0 Qtl" placeholderTextColor="#9CA3AF" value={newQty} onChangeText={setNewQty} />
+          </View>
+          <Text style={styles.label}>Target Quantity</Text>
+          <View style={styles.inputWrapper}>
+            <TextInput style={styles.input} placeholder="e.g. 500 Qtl" placeholderTextColor="#9CA3AF" value={newTarget} onChangeText={setNewTarget} />
+          </View>
+          <View style={{ flexDirection: 'row', gap: 10, marginTop: 16 }}>
+            <TouchableOpacity style={[styles.cancelBtn, { flex: 1, marginTop: 0 }]} onPress={() => setShowAddForm(false)}>
+              <Text style={styles.cancelBtnText}>Cancel</Text>
+            </TouchableOpacity>
+            <TouchableOpacity style={[styles.saveCropBtn, { flex: 1, marginTop: 0 }]} onPress={handleAddTarget}>
+              <Text style={styles.saveCropBtnText}>Save</Text>
+            </TouchableOpacity>
+          </View>
+        </View>
+      )}
+
+      <Text style={[styles.sectionTitle, { marginTop: 24 }]}>Current Targets</Text>
+      {fpoCrops.map((crop) => (
+        <View key={crop.id} style={styles.targetCard}>
+          <View style={styles.targetHeader}>
+            <Text style={styles.targetCrop}>{crop.type}</Text>
+          </View>
+          <View style={styles.targetRow}>
+            <View>
+              <Text style={styles.targetLabel}>Collected</Text>
+              <Text style={styles.fpoStat}>{crop.quantity}</Text>
+            </View>
+            <View>
+              <Text style={styles.targetLabel}>Target</Text>
+              <Text style={[styles.fpoStat, { color: '#16A34A', fontWeight: '700' }]}>{crop.target}</Text>
+            </View>
+          </View>
+        </View>
+      ))}
+      <View style={{ height: 100 }} />
+    </ScrollView>
+  );
+};
+
+const FPOContractsScreen = ({ onBack }) => {
+  const [activeSubTab, setActiveSubTab] = useState('Available');
+
+  const contracts = [
+    { id: 1, type: 'Forward Contract', title: 'Soybean Bulk Supply', qty: '500 Qtl', price: '₹5,500/Qtl', date: '15 Dec 2024' },
+    { id: 2, type: 'Option Trade', title: 'Cotton Call Option', qty: '200 Qtl', price: 'Strike: ₹7,000', date: '30 Jan 2025' },
+    { id: 3, type: 'Forward Contract', title: 'Wheat Future Delivery', qty: '1000 Qtl', price: '₹2,400/Qtl', date: '20 Mar 2025' },
+    { id: 4, type: 'Option Trade', title: 'Chana Put Option', qty: '300 Qtl', price: 'Strike: ₹5,000', date: '10 Feb 2025' },
+  ];
+
+  const approvedContracts = [
+    { id: 101, type: 'Forward Contract', title: 'Maize Supply #CN-99', qty: '400 Qtl', status: 'Active', signedDate: '01 Dec 2024' },
+    { id: 102, type: 'Option Trade', title: 'Soybean Hedge #OPT-22', qty: '100 Qtl', status: 'Completed', signedDate: '20 Nov 2024' },
+  ];
+
+  const renderContractCard = (item, isApproved = false) => (
+    <View key={item.id} style={styles.contractCard}>
+      <View style={{ flexDirection: 'row', justifyContent: 'space-between', marginBottom: 8 }}>
+        <View style={[styles.courseTag, { backgroundColor: item.type === 'Option Trade' ? '#FEF3C7' : '#DCFCE7' }]}>
+          <Text style={[styles.courseTagText, { color: item.type === 'Option Trade' ? '#D97706' : '#166534' }]}>{item.type}</Text>
+        </View>
+        <Text style={styles.contractDetail}>{isApproved ? `Signed: ${item.signedDate}` : item.date}</Text>
       </View>
+      <Text style={styles.contractTitle}>{item.title}</Text>
+      <View style={styles.contractRow}>
+        <Text style={styles.contractValueLabel}>Qty: {item.qty}</Text>
+        <Text style={styles.contractValue}>{item.price || item.status}</Text>
+      </View>
+
+      {!isApproved ? (
+        <View style={{ flexDirection: 'row', gap: 12, marginTop: 16 }}>
+          <TouchableOpacity style={[styles.secondaryButton, { flex: 1, backgroundColor: '#EFF6FF', paddingVertical: 10, alignItems: 'center', borderRadius: 8 }]}>
+            <Text style={{ color: '#2563EB', fontWeight: '600' }}>Mark Interested</Text>
+          </TouchableOpacity>
+          <TouchableOpacity style={[styles.primaryButton, { flex: 1, marginTop: 0, paddingVertical: 10, borderRadius: 8 }]}>
+            <Text style={{ color: '#fff', fontWeight: '600' }}>Sign Contract</Text>
+          </TouchableOpacity>
+        </View>
+      ) : (
+        <View style={[styles.statusBadge, { marginTop: 16, alignSelf: 'flex-start', backgroundColor: item.status === 'Active' ? '#DCFCE7' : '#E5E7EB' }]}>
+          <Text style={[styles.statusText, { color: item.status === 'Active' ? '#166534' : '#374151' }]}>{item.status}</Text>
+        </View>
+      )}
     </View>
-  </ScrollView>
-);
+  );
+
+  return (
+    <ScrollView contentContainerStyle={styles.screenScroll} showsVerticalScrollIndicator={false}>
+      <View style={{ flexDirection: 'row', alignItems: 'center', marginBottom: 24 }}>
+        <TouchableOpacity onPress={onBack} style={{ marginRight: 12 }}>
+          <Feather name="arrow-left" size={24} color="#111827" />
+        </TouchableOpacity>
+        <Text style={[styles.headerTitle, { marginBottom: 0 }]}>Contracts Manager</Text>
+      </View>
+
+      {/* Sub Tab Switcher */}
+      <View style={styles.fpoSwitcher}>
+        <TouchableOpacity
+          style={[styles.fpoSwitchItem, activeSubTab === 'Available' && styles.fpoSwitchItemActive]}
+          onPress={() => setActiveSubTab('Available')}
+        >
+          <Text style={[styles.fpoSwitchText, activeSubTab === 'Available' && styles.fpoSwitchTextActive]}>Available</Text>
+        </TouchableOpacity>
+        <TouchableOpacity
+          style={[styles.fpoSwitchItem, activeSubTab === 'Approved' && styles.fpoSwitchItemActive]}
+          onPress={() => setActiveSubTab('Approved')}
+        >
+          <Text style={[styles.fpoSwitchText, activeSubTab === 'Approved' && styles.fpoSwitchTextActive]}>Approved</Text>
+        </TouchableOpacity>
+      </View>
+
+      {activeSubTab === 'Available' ? (
+        <>
+          <Text style={styles.sectionTitle}>Forward Contracts</Text>
+          {contracts.filter(c => c.type === 'Forward Contract').map(c => renderContractCard(c))}
+
+          <Text style={[styles.sectionTitle, { marginTop: 24 }]}>Option Trades</Text>
+          {contracts.filter(c => c.type === 'Option Trade').map(c => renderContractCard(c))}
+        </>
+      ) : (
+        <>
+          <Text style={styles.sectionTitle}>My Approved Contracts</Text>
+          {approvedContracts.map(c => renderContractCard(c, true))}
+        </>
+      )}
+
+      <View style={{ height: 100 }} />
+    </ScrollView>
+  );
+};
 
 const FPOMainScreen = ({ onLogout }) => {
   const [activeTab, setActiveTab] = useState('Home');
+  const { t } = useLanguage();
 
   const renderContent = () => {
     switch (activeTab) {
       case 'Home': return <FPOHomeScreen />;
-      case 'Members': return <MembersScreen />;
-      case 'Contracts': return <FPOContractsScreen />;
-      case 'Analytics': return <AnalyticsScreen />;
+      case 'Crops': return <FPOCropsScreen onBack={() => setActiveTab('Home')} />;
+      case 'Contracts': return <FPOContractsScreen onBack={() => setActiveTab('Home')} />;
       case 'Profile': return <ProfileScreen onLogout={onLogout} />;
       default: return <FPOHomeScreen />;
     }
@@ -831,11 +1147,10 @@ const FPOMainScreen = ({ onLogout }) => {
             style={styles.bottomNavBar}
           >
             {[
-              { id: 'Home', icon: 'home', label: 'Home' },
-              { id: 'Members', icon: 'users', label: 'Members' },
+              { id: 'Home', icon: 'home', label: t('home') },
+              { id: 'Crops', icon: 'layers', label: t('myCrops') },
               { id: 'Contracts', icon: 'file-text', label: 'Contracts' },
-              { id: 'Analytics', icon: 'pie-chart', label: 'Analytics' },
-              { id: 'Profile', icon: 'user', label: 'Profile' },
+              { id: 'Profile', icon: 'user', label: t('profile') },
             ].map((tab) => {
               const isActive = activeTab === tab.id;
               return (
@@ -864,75 +1179,155 @@ const FPOMainScreen = ({ onLogout }) => {
 
 // --- Buyer Screens ---
 
-const BuyerHomeScreen = () => (
-  <ScrollView contentContainerStyle={styles.screenScroll} showsVerticalScrollIndicator={false}>
-    <View style={styles.header}>
-      <Text style={styles.headerTitle}>Buyer Dashboard</Text>
-    </View>
-
-    {/* Stats Row */}
-    <View style={{ flexDirection: 'row', justifyContent: 'space-between', marginBottom: 24 }}>
-      <View style={[styles.statCard, { backgroundColor: '#EFF6FF' }]}>
-        <Text style={styles.statLabel}>Active Orders</Text>
-        <Text style={[styles.statValue, { color: '#2563EB' }]}>8</Text>
-        <Feather name="shopping-cart" size={20} color="#2563EB" style={styles.statIcon} />
+const BuyerFindFPOScreen = ({ onBack }) => {
+  const { t } = useLanguage();
+  return (
+    <ScrollView contentContainerStyle={styles.screenScroll} showsVerticalScrollIndicator={false}>
+      <View style={{ flexDirection: 'row', alignItems: 'center', marginBottom: 24 }}>
+        <Text style={[styles.headerTitle, { marginBottom: 0 }]}>Find Nearby FPOs</Text>
       </View>
-      <View style={[styles.statCard, { backgroundColor: '#ECFDF5' }]}>
-        <Text style={styles.statLabel}>Total Vol (Qtl)</Text>
-        <Text style={[styles.statValue, { color: '#059669' }]}>450</Text>
-        <Feather name="layers" size={20} color="#059669" style={styles.statIcon} />
+      <Text style={styles.subtitle}>Connect with Farmer Producer Organizations for direct procurement.</Text>
+
+      <View style={styles.searchContainer}>
+        <Feather name="search" size={20} color="#9CA3AF" />
+        <TextInput placeholder="Search by Location or Crop..." style={styles.searchInput} placeholderTextColor="#9CA3AF" />
       </View>
-    </View>
 
-    {/* Recent Activities */}
-    <Text style={styles.sectionTitle}>Recent Procurement</Text>
-    {['Order #B-405: 50 Qtl Soybean confirmed', 'Contract #C-901: Payment Processed', 'New Offer from FPO: Wheat @ 2200'].map((act, i) => (
-      <View key={i} style={styles.activityCard}>
-        <View style={[styles.activityDot, { backgroundColor: '#2563EB' }]} />
-        <Text style={styles.activityText}>{act}</Text>
+      {[
+        { id: 1, name: 'Green Valley Farmers Producer Co.', location: 'Akola, MH', members: 450, crop: 'Soybean, Cotton' },
+        { id: 2, name: 'Vidarbha Agro FPO', location: 'Amravati, MH', members: 320, crop: 'Oranges, Tur' },
+        { id: 3, name: 'Shetkari Vikas Gat', location: 'Washim, MH', members: 150, crop: 'Wheat, Gram' },
+      ].map((fpo) => (
+        <View key={fpo.id} style={styles.fpoCard}>
+          <View style={styles.fpoCardHeader}>
+            <View style={styles.fpoCardIcon}>
+              <Text style={styles.fpoInitials}>{fpo.name.substring(0, 1)}</Text>
+            </View>
+            <View style={{ flex: 1 }}>
+              <Text style={styles.fpoCardName}>{fpo.name}</Text>
+              <Text style={styles.fpoCardLocation}>
+                <Feather name="map-pin" size={12} color="#6B7280" /> {fpo.location}
+              </Text>
+            </View>
+          </View>
+          <View style={styles.fpoCardStats}>
+            <Text style={styles.fpoStat}><Text style={{ fontWeight: '700' }}>{fpo.members}</Text> Members</Text>
+            <Text style={styles.fpoStat}><Text style={{ fontWeight: '700' }}>Focus:</Text> {fpo.crop}</Text>
+          </View>
+          <View style={{ flexDirection: 'row', gap: 8 }}>
+            <TouchableOpacity style={[styles.joinBtn, { flex: 1, backgroundColor: '#EFF6FF' }]}>
+              <Text style={[styles.joinBtnText, { color: '#2563EB' }]}>View Details</Text>
+            </TouchableOpacity>
+            <TouchableOpacity style={[styles.joinBtn, { flex: 1 }]}>
+              <Text style={styles.joinBtnText}>Contact</Text>
+              <Feather name="message-circle" size={16} color="#FFF" />
+            </TouchableOpacity>
+          </View>
+        </View>
+      ))}
+      <View style={{ height: 100 }} />
+    </ScrollView>
+  );
+};
+
+const BuyerRaiseContractScreen = ({ onBack }) => {
+  const [contractType, setContractType] = useState('Forward'); // 'Forward' or 'Option'
+  const [cropType, setCropType] = useState('');
+  const [price, setPrice] = useState('');
+  const [deliveryDate, setDeliveryDate] = useState('');
+
+  const myContracts = [
+    { id: 101, type: 'Forward', crop: 'Soybean', price: '₹5,500/Qtl', status: 'Approved', date: '01 Dec 2024' },
+    { id: 102, type: 'Option', crop: 'Cotton', price: 'Strike: ₹7,000', status: 'Pending', date: '05 Dec 2024' },
+  ];
+
+  return (
+    <ScrollView contentContainerStyle={styles.screenScroll} showsVerticalScrollIndicator={false}>
+      <View style={{ flexDirection: 'row', alignItems: 'center', marginBottom: 24 }}>
+        <TouchableOpacity onPress={onBack} style={{ marginRight: 12 }}>
+          <Feather name="arrow-left" size={24} color="#111827" />
+        </TouchableOpacity>
+        <Text style={[styles.headerTitle, { marginBottom: 0 }]}>Raise New Contract</Text>
       </View>
-    ))}
-  </ScrollView>
-);
 
-const BuyerContractsScreen = () => (
-  <TradeScreen /> // Reusing Trade Screen
-);
+      <View style={styles.createCropForm}>
+        <Text style={styles.formTitle}>Contract Details</Text>
 
-const BuyerAnalyticsScreen = () => (
-  <ScrollView contentContainerStyle={styles.screenScroll} showsVerticalScrollIndicator={false}>
-    <View style={styles.header}>
-      <Text style={styles.headerTitle}>Procurement Analytics</Text>
-    </View>
+        {/* Type Toggle */}
+        <View style={{ flexDirection: 'row', marginBottom: 16, backgroundColor: '#F3F4F6', borderRadius: 8, padding: 4 }}>
+          <TouchableOpacity
+            style={[
+              { flex: 1, paddingVertical: 8, alignItems: 'center', borderRadius: 6 },
+              contractType === 'Forward' && { backgroundColor: '#FFFFFF', shadowColor: '#000', shadowOpacity: 0.05, shadowRadius: 2 }
+            ]}
+            onPress={() => setContractType('Forward')}
+          >
+            <Text style={[{ fontWeight: '600', color: '#6B7280' }, contractType === 'Forward' && { color: '#16A34A' }]}>Forward Contract</Text>
+          </TouchableOpacity>
+          <TouchableOpacity
+            style={[
+              { flex: 1, paddingVertical: 8, alignItems: 'center', borderRadius: 6 },
+              contractType === 'Option' && { backgroundColor: '#FFFFFF', shadowColor: '#000', shadowOpacity: 0.05, shadowRadius: 2 }
+            ]}
+            onPress={() => setContractType('Option')}
+          >
+            <Text style={[{ fontWeight: '600', color: '#6B7280' }, contractType === 'Option' && { color: '#16A34A' }]}>Option Trade</Text>
+          </TouchableOpacity>
+        </View>
 
-    <View style={styles.chartCard}>
-      <Text style={styles.chartTitle}>Spending Trends</Text>
-      <View style={{ height: 150, alignItems: 'center', justifyContent: 'center', backgroundColor: '#F9FAFB', borderRadius: 12, marginTop: 12 }}>
-        <Text style={{ color: '#9CA3AF' }}>Spending Chart Placeholder</Text>
-        <Feather name="bar-chart-2" size={40} color="#D1D5DB" style={{ marginTop: 8 }} />
+        <Text style={styles.label}>Crop Type</Text>
+        <View style={styles.inputWrapper}>
+          <TextInput style={styles.input} placeholder="e.g. Soybean" placeholderTextColor="#9CA3AF" value={cropType} onChangeText={setCropType} />
+        </View>
+
+        <Text style={styles.label}>{contractType === 'Option' ? 'Strike Price' : 'Offer Price (per Qtl)'}</Text>
+        <View style={styles.inputWrapper}>
+          <TextInput style={styles.input} placeholder="e.g. 5500" placeholderTextColor="#9CA3AF" keyboardType="numeric" value={price} onChangeText={setPrice} />
+        </View>
+
+        <Text style={styles.label}>Expected Delivery Date</Text>
+        <View style={styles.inputWrapper}>
+          <TextInput style={styles.input} placeholder="e.g. 15 Jan 2025" placeholderTextColor="#9CA3AF" value={deliveryDate} onChangeText={setDeliveryDate} />
+          <Feather name="calendar" size={18} color="#9CA3AF" style={{ marginRight: 12 }} />
+        </View>
+
+        <TouchableOpacity style={styles.saveCropBtn}>
+          <Text style={styles.saveCropBtnText}>Raise Contract</Text>
+        </TouchableOpacity>
       </View>
-    </View>
 
-    <View style={styles.chartCard}>
-      <Text style={styles.chartTitle}>Crop Distribution</Text>
-      <View style={{ height: 150, alignItems: 'center', justifyContent: 'center', backgroundColor: '#F9FAFB', borderRadius: 12, marginTop: 12 }}>
-        <Text style={{ color: '#9CA3AF' }}>Pie Chart Placeholder</Text>
-        <Feather name="pie-chart" size={40} color="#D1D5DB" style={{ marginTop: 8 }} />
-      </View>
-    </View>
-  </ScrollView>
-);
+      <Text style={[styles.sectionTitle, { marginTop: 24 }]}>My Contracts</Text>
+
+      {myContracts.map((item) => (
+        <View key={item.id} style={styles.contractCard}>
+          <View style={{ flexDirection: 'row', justifyContent: 'space-between', marginBottom: 8 }}>
+            <View style={[styles.courseTag, { backgroundColor: item.type === 'Option' ? '#FEF3C7' : '#DCFCE7' }]}>
+              <Text style={[styles.courseTagText, { color: item.type === 'Option' ? '#D97706' : '#166534' }]}>{item.type}</Text>
+            </View>
+            <View style={[styles.statusBadge, { backgroundColor: item.status === 'Approved' ? '#DCFCE7' : '#FEF3C7' }]}>
+              <Text style={[styles.statusText, { color: item.status === 'Approved' ? '#166534' : '#D97706' }]}>{item.status}</Text>
+            </View>
+          </View>
+          <Text style={styles.contractTitle}>{item.crop} - {item.price}</Text>
+          <Text style={styles.contractDetail}>Created on: {item.date}</Text>
+        </View>
+      ))}
+
+      <View style={{ height: 100 }} />
+    </ScrollView>
+  );
+};
 
 const BuyerMainScreen = ({ onLogout }) => {
-  const [activeTab, setActiveTab] = useState('Home');
+  const [activeTab, setActiveTab] = useState('FindFPO');
+  const { t } = useLanguage();
 
   const renderContent = () => {
     switch (activeTab) {
-      case 'Home': return <BuyerHomeScreen />;
-      case 'Contracts': return <BuyerContractsScreen />;
-      case 'Analytics': return <BuyerAnalyticsScreen />;
+      case 'FindFPO': return <BuyerFindFPOScreen />;
+      case 'RaiseContract': return <BuyerRaiseContractScreen onBack={() => setActiveTab('FindFPO')} />;
       case 'Profile': return <ProfileScreen onLogout={onLogout} />;
-      default: return <BuyerHomeScreen />;
+      default: return <BuyerFindFPOScreen />;
     }
   };
 
@@ -951,10 +1346,9 @@ const BuyerMainScreen = ({ onLogout }) => {
             style={styles.bottomNavBar}
           >
             {[
-              { id: 'Home', icon: 'home', label: 'Home' },
-              { id: 'Contracts', icon: 'file-text', label: 'Contracts' },
-              { id: 'Analytics', icon: 'pie-chart', label: 'Analytics' },
-              { id: 'Profile', icon: 'user', label: 'Profile' },
+              { id: 'FindFPO', icon: 'search', label: 'Find FPO' },
+              { id: 'RaiseContract', icon: 'file-plus', label: 'Contracts' },
+              { id: 'Profile', icon: 'user', label: t('profile') },
             ].map((tab) => {
               const isActive = activeTab === tab.id;
               return (
@@ -983,134 +1377,131 @@ const BuyerMainScreen = ({ onLogout }) => {
 
 // --- New FPO Screen for Farmer ---
 
-const MyFPOTab = () => (
-  <View style={styles.tabContent}>
-    <View style={styles.fpoHeaderCard}>
-      <View style={styles.fpoIconContainer}>
-        <MaterialCommunityIcons name="warehouse" size={32} color="#059669" />
+const MyFPOTab = () => {
+  const { t } = useLanguage();
+  return (
+    <View style={styles.tabContent}>
+      <View style={styles.fpoHeaderCard}>
+        <View style={styles.fpoIconContainer}>
+          <MaterialCommunityIcons name="warehouse" size={32} color="#059669" />
+        </View>
+        <View>
+          <Text style={styles.fpoName}>Sahyadri Farmers Producer Co.</Text>
+          <Text style={styles.fpoId}>Reg ID: MH-FPO-2024-882</Text>
+        </View>
       </View>
-      <View>
-        <Text style={styles.fpoName}>Sahyadri Farmers Producer Co.</Text>
-        <Text style={styles.fpoId}>Reg ID: MH-FPO-2024-882</Text>
-      </View>
-    </View>
 
-    <Text style={styles.sectionTitle}>Crop Targets & Fulfillment</Text>
-    <View style={styles.targetCard}>
-      <View style={styles.targetHeader}>
-        <Text style={styles.targetCrop}>Soybean (Yellow)</Text>
-        <Text style={styles.targetStatus}>64% Fulfilled</Text>
+      <Text style={styles.sectionTitle}>{t('cropTargets')}</Text>
+      <View style={styles.targetCard}>
+        <View style={styles.targetHeader}>
+          <Text style={styles.targetCrop}>Soybean (Yellow)</Text>
+        </View>
+        <View style={styles.targetRow}>
+          <Text style={styles.targetLabel}>Target: 5,000 Qtl</Text>
+        </View>
+        <Text style={styles.targetFooter}>FPO is actively collecting. Bonus for early delivery.</Text>
       </View>
-      <View style={styles.targetRow}>
-        <Text style={styles.targetLabel}>Target: 5,000 Qtl</Text>
-        <Text style={styles.targetLabel}>Collected: 3,200 Qtl</Text>
-      </View>
-      <View style={styles.progressBarBg}>
-        <View style={[styles.progressBarFill, { width: '64%' }]} />
-      </View>
-      <Text style={styles.targetFooter}>FPO is actively collecting. Bonus for early delivery.</Text>
-    </View>
 
-    <View style={styles.targetCard}>
-      <View style={styles.targetHeader}>
-        <Text style={styles.targetCrop}>Chana (Chickpea)</Text>
-        <Text style={styles.targetStatus}>Pending Start</Text>
+      <View style={styles.targetCard}>
+        <View style={styles.targetHeader}>
+          <Text style={styles.targetCrop}>Chana (Chickpea)</Text>
+        </View>
+        <View style={styles.targetRow}>
+          <Text style={styles.targetLabel}>Target: 2,000 Qtl</Text>
+        </View>
+        <Text style={styles.targetFooter}>Collection starts in 2 weeks.</Text>
       </View>
-      <View style={styles.targetRow}>
-        <Text style={styles.targetLabel}>Target: 2,000 Qtl</Text>
-        <Text style={styles.targetLabel}>Collected: 0 Qtl</Text>
-      </View>
-      <View style={styles.progressBarBg}>
-        <View style={[styles.progressBarFill, { width: '0%', backgroundColor: '#9CA3AF' }]} />
-      </View>
-      <Text style={styles.targetFooter}>Collection starts in 2 weeks.</Text>
-    </View>
 
-    <Text style={styles.sectionTitle}>Proposed Contracts</Text>
-    <Text style={styles.subtitle}>Review and agree to participate in FPO forward contracts.</Text>
+      <Text style={styles.sectionTitle}>{t('proposedContracts')}</Text>
+      <Text style={styles.subtitle}>Review and agree to participate in FPO forward contracts.</Text>
 
-    {[
-      { id: 1, title: 'Forward Sale to Cargill', crop: 'Soybean', rate: '₹6,100 / Qtl', delivery: '15 Dec 2024', qty: '500 Qtl' },
-      { id: 2, title: 'Option Contract (Call)', crop: 'Cotton', rate: 'Premium ₹50', delivery: 'Jan 2025', qty: '1000 Bales' },
-    ].map((contract, index) => (
-      <View key={contract.id} style={styles.contractProposalCard}>
-        <View style={styles.proposalHeader}>
-          <Text style={styles.proposalTitle}>{contract.title}</Text>
-          <View style={styles.proposalBadge}>
-            <Text style={styles.proposalBadgeText}>New</Text>
+      {[
+        { id: 1, title: 'Forward Sale to Cargill', crop: 'Soybean', rate: '₹6,100 / Qtl', delivery: '15 Dec 2024', qty: '500 Qtl' },
+        { id: 2, title: 'Option Contract (Call)', crop: 'Cotton', rate: 'Premium ₹50', delivery: 'Jan 2025', qty: '1000 Bales' },
+      ].map((contract, index) => (
+        <View key={contract.id} style={styles.contractProposalCard}>
+          <View style={styles.proposalHeader}>
+            <Text style={styles.proposalTitle}>{contract.title}</Text>
+            <View style={styles.proposalBadge}>
+              <Text style={styles.proposalBadgeText}>New</Text>
+            </View>
+          </View>
+          <View style={styles.proposalDetails}>
+            <View style={styles.proposalRow}>
+              <MaterialCommunityIcons name="sprout" size={16} color="#6B7280" />
+              <Text style={styles.proposalText}>Crop: {contract.crop}</Text>
+            </View>
+            <View style={styles.proposalRow}>
+              <MaterialCommunityIcons name="cash" size={16} color="#6B7280" />
+              <Text style={styles.proposalText}>Rate: {contract.rate}</Text>
+            </View>
+            <View style={styles.proposalRow}>
+              <MaterialCommunityIcons name="calendar" size={16} color="#6B7280" />
+              <Text style={styles.proposalText}>Delivery: {contract.delivery}</Text>
+            </View>
+          </View>
+
+          <View style={styles.proposalActions}>
+            <TouchableOpacity style={styles.actionBtnOutline}>
+              <Text style={styles.actionBtnTextOutline}>Decline</Text>
+            </TouchableOpacity>
+            <TouchableOpacity style={styles.actionBtnPrimary}>
+              <Text style={styles.actionBtnTextPrimary}>Agree & Participate</Text>
+            </TouchableOpacity>
           </View>
         </View>
-        <View style={styles.proposalDetails}>
-          <View style={styles.proposalRow}>
-            <MaterialCommunityIcons name="sprout" size={16} color="#6B7280" />
-            <Text style={styles.proposalText}>Crop: {contract.crop}</Text>
-          </View>
-          <View style={styles.proposalRow}>
-            <MaterialCommunityIcons name="cash" size={16} color="#6B7280" />
-            <Text style={styles.proposalText}>Rate: {contract.rate}</Text>
-          </View>
-          <View style={styles.proposalRow}>
-            <MaterialCommunityIcons name="calendar" size={16} color="#6B7280" />
-            <Text style={styles.proposalText}>Delivery: {contract.delivery}</Text>
-          </View>
-        </View>
+      ))}
+      <View style={{ height: 100 }} />
+    </View>
+  );
+};
 
-        <View style={styles.proposalActions}>
-          <TouchableOpacity style={styles.actionBtnOutline}>
-            <Text style={styles.actionBtnTextOutline}>Decline</Text>
+const JoinFPOTab = () => {
+  const { t } = useLanguage();
+  return (
+    <View style={styles.tabContent}>
+      <Text style={styles.headerTitle}>{t('joinAnFPO')}</Text>
+      <Text style={styles.subtitle}>Find and join Farmer Producer Organizations near you to get better rates and market access.</Text>
+
+      <View style={styles.searchContainer}>
+        <Feather name="search" size={20} color="#9CA3AF" />
+        <TextInput placeholder={t('searchFPOPlaceholder')} style={styles.searchInput} placeholderTextColor="#9CA3AF" />
+      </View>
+
+      {[
+        { id: 1, name: 'Green Valley Farmers Producer Co.', location: 'Akola, MH', members: 450, crop: 'Soybean, Cotton' },
+        { id: 2, name: 'Vidarbha Agro FPO', location: 'Amravati, MH', members: 320, crop: 'Oranges, Tur' },
+        { id: 3, name: 'Shetkari Vikas Gat', location: 'Washim, MH', members: 150, crop: 'Wheat, Gram' },
+      ].map((fpo) => (
+        <View key={fpo.id} style={styles.fpoCard}>
+          <View style={styles.fpoCardHeader}>
+            <View style={styles.fpoCardIcon}>
+              <Text style={styles.fpoInitials}>{fpo.name.substring(0, 1)}</Text>
+            </View>
+            <View style={{ flex: 1 }}>
+              <Text style={styles.fpoCardName}>{fpo.name}</Text>
+              <Text style={styles.fpoCardLocation}>
+                <Feather name="map-pin" size={12} color="#6B7280" /> {fpo.location}
+              </Text>
+            </View>
+          </View>
+          <View style={styles.fpoCardStats}>
+            <Text style={styles.fpoStat}><Text style={{ fontWeight: '700' }}>{fpo.members}</Text> Members</Text>
+            <Text style={styles.fpoStat}><Text style={{ fontWeight: '700' }}>Focus:</Text> {fpo.crop}</Text>
+          </View>
+          <TouchableOpacity style={styles.joinBtn}>
+            <Text style={styles.joinBtnText}>{t('viewDetailsJoin')}</Text>
+            <Feather name="arrow-right" size={16} color="#FFF" />
           </TouchableOpacity>
-          <TouchableOpacity style={styles.actionBtnPrimary}>
-            <Text style={styles.actionBtnTextPrimary}>Agree & Participate</Text>
-          </TouchableOpacity>
         </View>
-      </View>
-    ))}
-    <View style={{ height: 100 }} />
-  </View>
-);
-
-const JoinFPOTab = () => (
-  <View style={styles.tabContent}>
-    <Text style={styles.headerTitle}>Join an FPO</Text>
-    <Text style={styles.subtitle}>Find and join Farmer Producer Organizations near you to get better rates and market access.</Text>
-
-    <View style={styles.searchContainer}>
-      <Feather name="search" size={20} color="#9CA3AF" />
-      <TextInput placeholder="Search by Village or Crop..." style={styles.searchInput} placeholderTextColor="#9CA3AF" />
+      ))}
+      <View style={{ height: 100 }} />
     </View>
-
-    {[
-      { id: 1, name: 'Green Valley Farmers Producer Co.', location: 'Akola, MH', members: 450, crop: 'Soybean, Cotton' },
-      { id: 2, name: 'Vidarbha Agro FPO', location: 'Amravati, MH', members: 320, crop: 'Oranges, Tur' },
-      { id: 3, name: 'Shetkari Vikas Gat', location: 'Washim, MH', members: 150, crop: 'Wheat, Gram' },
-    ].map((fpo) => (
-      <View key={fpo.id} style={styles.fpoCard}>
-        <View style={styles.fpoCardHeader}>
-          <View style={styles.fpoCardIcon}>
-            <Text style={styles.fpoInitials}>{fpo.name.substring(0, 1)}</Text>
-          </View>
-          <View style={{ flex: 1 }}>
-            <Text style={styles.fpoCardName}>{fpo.name}</Text>
-            <Text style={styles.fpoCardLocation}>
-              <Feather name="map-pin" size={12} color="#6B7280" /> {fpo.location}
-            </Text>
-          </View>
-        </View>
-        <View style={styles.fpoCardStats}>
-          <Text style={styles.fpoStat}><Text style={{ fontWeight: '700' }}>{fpo.members}</Text> Members</Text>
-          <Text style={styles.fpoStat}><Text style={{ fontWeight: '700' }}>Focus:</Text> {fpo.crop}</Text>
-        </View>
-        <TouchableOpacity style={styles.joinBtn}>
-          <Text style={styles.joinBtnText}>View Details & Join</Text>
-          <Feather name="arrow-right" size={16} color="#FFF" />
-        </TouchableOpacity>
-      </View>
-    ))}
-    <View style={{ height: 100 }} />
-  </View>
-);
+  );
+};
 
 const FPOScreen = () => {
+  const { t } = useLanguage();
   const [activeSubTab, setActiveSubTab] = useState('MyFPO');
 
   return (
@@ -1121,13 +1512,13 @@ const FPOScreen = () => {
             style={[styles.fpoSwitchItem, activeSubTab === 'MyFPO' && styles.fpoSwitchItemActive]}
             onPress={() => setActiveSubTab('MyFPO')}
           >
-            <Text style={[styles.fpoSwitchText, activeSubTab === 'MyFPO' && styles.fpoSwitchTextActive]}>My FPO</Text>
+            <Text style={[styles.fpoSwitchText, activeSubTab === 'MyFPO' && styles.fpoSwitchTextActive]}>{t('myFPO')}</Text>
           </TouchableOpacity>
           <TouchableOpacity
             style={[styles.fpoSwitchItem, activeSubTab === 'JoinFPO' && styles.fpoSwitchItemActive]}
             onPress={() => setActiveSubTab('JoinFPO')}
           >
-            <Text style={[styles.fpoSwitchText, activeSubTab === 'JoinFPO' && styles.fpoSwitchTextActive]}>Join FPO</Text>
+            <Text style={[styles.fpoSwitchText, activeSubTab === 'JoinFPO' && styles.fpoSwitchTextActive]}>{t('joinFPO')}</Text>
           </TouchableOpacity>
         </View>
 
@@ -1144,9 +1535,9 @@ const FarmerMainScreen = ({ onLogout }) => {
   const renderContent = () => {
     switch (activeTab) {
       case 'Home': return <HomeScreen />;
-      case 'Market': return <MarketScreen />;
+      case 'MyCrop': return <MyCropScreen onBack={() => setActiveTab('Home')} />;
       case 'FPO': return <FPOScreen />;
-      case 'Learn': return <LearnScreen />;
+      case 'Learn': return <LearnScreen onBack={() => setActiveTab('Home')} />;
       case 'Profile': return <ProfileScreen onLogout={onLogout} />;
       default: return <HomeScreen />;
     }
@@ -1168,9 +1559,9 @@ const FarmerMainScreen = ({ onLogout }) => {
           >
             {[
               { id: 'Home', icon: 'home', label: t('home') },
+              { id: 'MyCrop', icon: 'package', label: t('myCrops') },
               { id: 'FPO', icon: 'users', label: t('fpo') },
               { id: 'Learn', icon: 'book-open', label: t('learn') },
-              { id: 'Market', icon: 'bar-chart-2', label: t('market') },
               { id: 'Profile', icon: 'user', label: t('profile') },
             ].map((tab) => {
               const isActive = activeTab === tab.id;
@@ -1452,6 +1843,22 @@ const AuthScreen = ({ onLogin }) => {
               )}
             </TouchableOpacity>
 
+            {/* Test Mode / Demo Logins */}
+            <View style={styles.demoSection}>
+              <Text style={styles.demoLabel}>— Test Mode Logins —</Text>
+              <View style={styles.demoButtonsRow}>
+                <TouchableOpacity style={[styles.demoBtn, { backgroundColor: '#DCFCE7' }]} onPress={() => onLogin('Farmer')}>
+                  <Text style={[styles.demoBtnText, { color: '#166534' }]}>Farmer</Text>
+                </TouchableOpacity>
+                <TouchableOpacity style={[styles.demoBtn, { backgroundColor: '#DBEAFE' }]} onPress={() => onLogin('FPO')}>
+                  <Text style={[styles.demoBtnText, { color: '#1E40AF' }]}>FPO</Text>
+                </TouchableOpacity>
+                <TouchableOpacity style={[styles.demoBtn, { backgroundColor: '#F3F4F6' }]} onPress={() => onLogin('Buyer')}>
+                  <Text style={[styles.demoBtnText, { color: '#374151' }]}>Buyer</Text>
+                </TouchableOpacity>
+              </View>
+            </View>
+
           </View>
 
           {/* Footer Section */}
@@ -1490,7 +1897,7 @@ const AuthScreen = ({ onLogin }) => {
 
         </ScrollView>
       </SafeAreaView>
-    </View>
+    </View >
   );
 };
 
@@ -2350,6 +2757,15 @@ const styles = StyleSheet.create({
     fontSize: 13,
     color: '#4B5563',
   },
+  joinBtn: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    justifyContent: 'center',
+    backgroundColor: '#0F172A',
+    paddingVertical: 12,
+    borderRadius: 12,
+    gap: 8,
+  },
   joinBtnText: {
     color: '#FFFFFF',
     fontWeight: '600',
@@ -2502,5 +2918,166 @@ const styles = StyleSheet.create({
   closeButtonText: {
     color: 'white',
     fontWeight: '600',
+  },
+
+  // --- Demo / Test Mode Styles ---
+  demoSection: {
+    marginTop: 24,
+    alignItems: 'center',
+  },
+  demoLabel: {
+    fontSize: 12,
+    color: '#9CA3AF',
+    marginBottom: 12,
+    fontWeight: '500',
+    textTransform: 'uppercase',
+    letterSpacing: 1,
+  },
+  demoButtonsRow: {
+    flexDirection: 'row',
+    gap: 12,
+    width: '100%',
+    justifyContent: 'center',
+  },
+  demoBtn: {
+    paddingVertical: 10,
+    paddingHorizontal: 16,
+    borderRadius: 12,
+    minWidth: 80,
+    alignItems: 'center',
+  },
+  demoBtnText: {
+    fontSize: 13,
+    fontWeight: '700',
+  },
+
+  // --- My Crop Screen Styles ---
+  createCropBtn: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    justifyContent: 'center',
+    backgroundColor: '#059669',
+    paddingVertical: 14,
+    borderRadius: 16,
+    marginBottom: 24,
+    gap: 8,
+    shadowColor: '#059669',
+    shadowOffset: { width: 0, height: 4 },
+    shadowOpacity: 0.2,
+    shadowRadius: 8,
+    elevation: 4,
+  },
+  createCropBtnText: {
+    color: '#FFFFFF',
+    fontSize: 16,
+    fontWeight: '600',
+  },
+  cancelBtn: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    marginBottom: 16,
+    alignSelf: 'flex-start',
+    padding: 8,
+    gap: 4
+  },
+  cancelBtnText: {
+    color: '#EF4444',
+    fontWeight: '600'
+  },
+  createCropForm: {
+    backgroundColor: '#FFFFFF',
+    borderRadius: 24,
+    padding: 24,
+    shadowColor: '#64748B',
+    shadowOffset: { width: 0, height: 4 },
+    shadowOpacity: 0.05,
+    shadowRadius: 10,
+    elevation: 2,
+    borderWidth: 1,
+    borderColor: '#F3F4F6',
+  },
+  formTitle: {
+    fontSize: 18,
+    fontWeight: '700',
+    color: '#111827',
+    marginBottom: 20,
+  },
+  saveCropBtn: {
+    backgroundColor: '#0F172A',
+    borderRadius: 50,
+    height: 50,
+    alignItems: 'center',
+    justifyContent: 'center',
+    marginTop: 16,
+  },
+  saveCropBtnText: {
+    color: '#FFFFFF',
+    fontWeight: '600',
+    fontSize: 16,
+  },
+  myCropsList: {
+    gap: 16,
+  },
+  myCropCard: {
+    backgroundColor: '#FFFFFF',
+    borderRadius: 20,
+    padding: 16,
+    borderWidth: 1,
+    borderColor: '#E5E7EB',
+    shadowColor: '#000',
+    shadowOpacity: 0.03,
+    shadowRadius: 5,
+    elevation: 1,
+  },
+  myCropHeader: {
+    flexDirection: 'row',
+    alignItems: 'flex-start',
+    marginBottom: 12,
+  },
+  myCropIcon: {
+    width: 48,
+    height: 48,
+    borderRadius: 14,
+    backgroundColor: '#ECFDF5',
+    alignItems: 'center',
+    justifyContent: 'center',
+    marginRight: 12,
+  },
+  myCropName: {
+    fontSize: 16,
+    fontWeight: '700',
+    color: '#111827',
+  },
+  myCropDate: {
+    fontSize: 13,
+    color: '#6B7280',
+    marginTop: 2,
+  },
+  myCropBadge: {
+    backgroundColor: '#EFF6FF',
+    paddingHorizontal: 8,
+    paddingVertical: 4,
+    borderRadius: 8,
+  },
+  myCropBadgeText: {
+    fontSize: 11,
+    fontWeight: '600',
+    color: '#1E40AF',
+  },
+  myCropFooter: {
+    flexDirection: 'row',
+    justifyContent: 'space-between',
+    paddingTop: 12,
+    borderTopWidth: 1,
+    borderTopColor: '#F3F4F6',
+  },
+  myCropQtyLabel: {
+    fontSize: 13,
+    color: '#6B7280',
+  },
+  myCropQtyValue: {
+    fontSize: 14,
+    fontWeight: '700',
+    color: '#111827',
   },
 });
